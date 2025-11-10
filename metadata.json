@@ -1,0 +1,6 @@
+{
+  "name": "AI TRAVEL AGENT",
+  "description": "An AI-powered travel agent that generates personalized travel plans, including flights, hotels, itineraries, and budget estimations based on user input.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
